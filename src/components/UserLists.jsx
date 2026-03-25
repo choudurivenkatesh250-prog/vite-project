@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { useNavigate } from 'react-router-dom'
-import './styles/U]userLists.css'
+import './styles/userLists.css'
 
 const UserList = () => {
   const [users, setUsers] = useState([])
